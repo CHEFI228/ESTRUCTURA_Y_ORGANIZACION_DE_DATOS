@@ -243,27 +243,27 @@ while True:
             opcion1 = input("Ingresa una opcion dentro del menu: ")
 
             if opcion1 == "1":
-               numeros = [int (x) for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+               numeros = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
                buscar_numeros = int(input("Ingresa el numero a buscar: "))
                metodo_secuencial_n(numeros, buscar_numeros)
 
             elif opcion1 == "2":
-               numeros2 = [int (x) for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+               numeros2 = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
                buscar_numeros2 = int(input("Ingresa el numero a buscar: "))
                metodo_binario_n(numeros2, buscar_numeros2)
 
             elif opcion1 == "3":
-               numeros3 = [int (x) for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+               numeros3 = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
                buscar_numeros3 = int(input("Ingresa el numero a buscar: "))
                metodo_interpolacion_n(numeros3, buscar_numeros3)
 
             elif opcion1 =="4":
-               numeros4 = [int (x) for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+               numeros4 = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
                buscar_numeros4 = int(input("Ingresa el numero a buscar: "))
                metodo_saltos_n(numeros4, buscar_numeros4)
 
             elif opcion1 == "5":
-               numeros5 = [int (x) for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+               numeros5 = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
                buscar_numeros5 = int(input("Ingresa el numero a buscar: "))
                metodo_exponencial_n(numeros5, buscar_numeros5)
 
@@ -290,27 +290,27 @@ while True:
            opcion2 = input("Ingresa una opcion dentro del menu: ")
 
            if opcion2 == "1":
-              palabras = [x for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+              palabras = [x for x in input("Ingresa valores a la lista con espacio: ").split()]
               buscar_palabra = input("Ingresa la palabra a buscar: ")
               metodo_secuencial_p(palabras, buscar_palabra)
 
            elif opcion2 == "2":
-              palabras2 = [x for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+              palabras2 = [x for x in input("Ingresa valores a la lista con espacio: ").split()]
               buscar_palabra2 = input("Ingresa la palabra a buscar: ")
               metodo_binario_p(palabras2, buscar_palabra2)
 
            elif opcion2 == "3":
-              palabras3 = [x for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+              palabras3 = [x for x in input("Ingresa valores a la lista con espacio, recuerda ordenarla de manera alfabetica: ").split()]
               buscar_palabra3 = input("Ingresa la palabra a buscar: ")
               metodo_interpolacion_p(palabras3, buscar_palabra3)
 
            elif opcion2 == "4":
-              palabras4 = [x for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+              palabras4 = [x for x in input("Ingresa valores a la lista con espacio: ").split()]
               buscar_palabra4 = input("Ingresa la palabra a buscar: ")
               metodo_saltos_p(palabras4, buscar_palabra4)
 
            elif opcion2 == "5":
-              palabras5 = [x for x in input("Ingresa valores a la lista secuencial con espacio: ").split()]
+              palabras5 = [x for x in input("Ingresa valores a la lista con espacio: ").split()]
               buscar_palabra5 = input("Ingresa la palabra a buscar: ")
               metodo_exponencial_p(palabras5, buscar_palabra5)
 
