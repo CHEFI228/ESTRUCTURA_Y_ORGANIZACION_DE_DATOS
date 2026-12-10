@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #estructura estatica
 capacidad = 1
 azteca = []

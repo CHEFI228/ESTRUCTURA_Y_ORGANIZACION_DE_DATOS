@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #BUSQUEDA POR SALTOS
 import math
 numeros = [1, 3, 5, 7, 9, 15, 30, 40, 50]

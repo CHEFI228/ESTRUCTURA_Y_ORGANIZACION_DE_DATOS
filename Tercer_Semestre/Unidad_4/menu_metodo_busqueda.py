@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #METODO SECUENCIAL(LINEAL) - NUMEROS
 def metodo_secuencial_n(numeros, buscar_numeros):
  encontrado = False

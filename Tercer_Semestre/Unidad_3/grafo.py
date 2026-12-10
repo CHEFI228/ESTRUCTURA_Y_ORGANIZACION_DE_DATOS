@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 """
 grafo = {
     "A": ["B", "C"],

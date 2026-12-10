@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 capacidad_maxima = 5
 pila = []
 

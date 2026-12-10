@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 pila = []
 
 def push_dinamica(pila, elementos):

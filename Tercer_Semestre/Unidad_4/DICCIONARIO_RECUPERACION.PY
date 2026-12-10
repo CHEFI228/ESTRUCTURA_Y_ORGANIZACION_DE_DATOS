@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 alumnos = {
     1:{"Nombre": "Fatima", "Edad": 20, "Carrera": "Tics"},
     2:{"Nombre": "Luis", "Edad": 22, "Carrera": "Medicina"},

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 def metodo_burbuja(letras):
  for i in range (len(letras)):
     for j in range(len(letras) - 1):

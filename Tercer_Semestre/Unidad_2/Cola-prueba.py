@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 cola1 = []
 cola2 = []
 cola3 = []

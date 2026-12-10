@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 def lista(l):
 
     print("Los valores son: ")

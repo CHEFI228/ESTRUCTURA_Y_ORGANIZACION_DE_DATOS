@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #EJEMPLO DEL PROFESOR SOBRE COLA ESTATICA 
 """
 class colaestatica:

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #ESTABLECES UN LIMITE DONDE TU ELIGES CUANTOS ELEMENTOS ENTRAN A LA COLA
 class colaestatica:
     def __init__ (self, capacidad):

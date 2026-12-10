@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 estudiantes = []
 
 def agregar ():

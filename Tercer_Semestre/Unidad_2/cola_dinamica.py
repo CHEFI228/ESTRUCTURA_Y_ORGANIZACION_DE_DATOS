@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 cola = []
 print("La cola inicial es: ", cola)
 

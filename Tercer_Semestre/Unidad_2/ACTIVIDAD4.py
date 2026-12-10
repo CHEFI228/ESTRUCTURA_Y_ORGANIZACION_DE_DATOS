@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 def push_estatica(pila, elemento):
    if isFull():
         print("No se puede agregar elementos, la pila esta llena")

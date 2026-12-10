@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 def metodo_burbuja(numeros):
  for i in range (len(numeros)):
     for j in range(len(numeros) - 1):

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 while True:
     print("1. Estructura estatica")
     print("2. Estructura dinamica")

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 # CREAR UNA COLA
 Cola = []
 

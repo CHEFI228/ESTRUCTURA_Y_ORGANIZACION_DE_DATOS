@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #EJEMPLO QUE HIZO EL PROFESOR
 """
 capacidad = 3

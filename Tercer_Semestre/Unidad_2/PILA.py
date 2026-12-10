@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #EJEMPLO QUE REALICE YO MISMO
 pila = ["Hola, mundo"]
 print(pila)

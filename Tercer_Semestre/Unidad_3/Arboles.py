@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 """
 class Nodo:
     def __init__(self, dato):

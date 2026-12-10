@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Pila estatica
 capacidad_maxima = 3
 pila = []

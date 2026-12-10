@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 while True:
     print("Menu Principal")
     print("1. Agrega una cancion")

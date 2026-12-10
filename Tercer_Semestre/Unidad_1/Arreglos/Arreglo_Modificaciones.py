@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Modificaciones
 while True: 
     print("Menu principal")

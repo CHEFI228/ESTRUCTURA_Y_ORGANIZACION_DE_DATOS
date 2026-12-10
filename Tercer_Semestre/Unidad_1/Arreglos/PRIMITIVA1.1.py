@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 datos = []
 
 datos.append(input("Ingresa tu nombre: "))

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 class pila:
     def __init__(self):
         self.dato = [] 

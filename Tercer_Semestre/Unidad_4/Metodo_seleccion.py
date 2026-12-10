@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Metodo de seleccion - Selection Sort
 numeros = [9, 7, 2, 1, 10, 5, 4, 3]
 for i in range(len(numeros)):

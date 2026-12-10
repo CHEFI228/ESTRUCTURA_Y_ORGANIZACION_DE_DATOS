@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 palabras = ["arbol1", "carlos", "pedro"]
 buscar = input("Ingresa una palabra a buscar: ")
 

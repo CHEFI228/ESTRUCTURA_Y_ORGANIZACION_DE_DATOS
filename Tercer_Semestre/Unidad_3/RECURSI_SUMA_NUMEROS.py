@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 """
 def suma_numero(n):
     if n <= 0:

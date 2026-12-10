@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 # ACTIVIDAD: MINIMO DE 10 NODOS DONDE INGRESE EL USUARIO LOS DATOS, DEBE IR EL PREORDEN, INORDEN Y POSTORDEN. 
 class Nodo:
     def __init__(self, dato):

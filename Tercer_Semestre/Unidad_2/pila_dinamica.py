@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #PILA DINAMICA SIN DEF
 """
 pila = []

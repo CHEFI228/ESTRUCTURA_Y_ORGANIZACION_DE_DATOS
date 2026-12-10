@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #self: sirve para que los metodos puedan acceder a los datos y funciones directamente
 
 class pila:

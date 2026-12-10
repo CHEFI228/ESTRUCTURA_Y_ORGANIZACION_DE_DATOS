@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #suma de numeros 
 
 def suma_numeros(n):

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Metodo burbuja - Bubble sort
 numeros = [int (x) for x in input("Ingresa valores a la lista: ").split()]
 for i in range (len(numeros)):

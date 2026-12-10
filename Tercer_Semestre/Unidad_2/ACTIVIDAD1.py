@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 capacidad_maxima = 5
 pila = []
 print("LA CAPACIDAD MAXIMA DE LA PILA ES DE 5")

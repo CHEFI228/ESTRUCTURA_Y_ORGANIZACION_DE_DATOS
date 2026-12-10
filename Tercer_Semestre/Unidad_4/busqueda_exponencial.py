@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #BUSQUEDA EXPONENCIAL
 numeros = [2, 4, 6, 8, 10, 12, 14, 65, 68]
 buscar = int(input("Ingresa el numero a buscar: "))

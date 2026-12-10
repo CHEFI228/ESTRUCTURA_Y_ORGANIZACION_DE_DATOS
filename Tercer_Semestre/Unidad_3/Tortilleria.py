@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 fila = []
 
 def enqueue (fila, personas):

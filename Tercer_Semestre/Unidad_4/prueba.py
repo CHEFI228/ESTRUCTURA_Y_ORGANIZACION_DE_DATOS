@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 archivo = open("Prueba.txt", "r")
 datos = archivo.readlines()
 print("Datos recuperados:")

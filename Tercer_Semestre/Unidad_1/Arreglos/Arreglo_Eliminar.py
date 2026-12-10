@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 Frutas = ["Sandia", "Platano", "Manzana", "Pera", "Melon"]
 print("Las frutas son:", Frutas)
 Frutas.remove("Pera")

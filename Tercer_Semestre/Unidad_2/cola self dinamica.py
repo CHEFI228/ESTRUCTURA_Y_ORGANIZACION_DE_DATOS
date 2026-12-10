@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 class coladinamica:
     def __init__ (self):
      self.cola = []

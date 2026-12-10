@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Metodo binario
 numeros = [int (x) for x in input("Ingresa valores a la lista con espacio: ").split()]
 

@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #Ordenamiento rapido
 def quicksort(lista, inicio, fin):
     if inicio < fin:

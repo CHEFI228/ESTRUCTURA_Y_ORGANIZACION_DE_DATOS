@@ -1,3 +1,4 @@
+# Autor: Luis Ángel Basilio Ruiz
 #metodo de mezcla - mergesort
 def merge_sort(lista):
     if len(lista) > 1:
