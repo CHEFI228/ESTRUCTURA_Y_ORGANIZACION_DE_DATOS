@@ -1,0 +1,6 @@
+archivo = open("Prueba.txt", "r")
+datos = archivo.readlines()
+print("Datos recuperados:")
+for dato in datos:
+    print(dato.strip())
+archivo.close()
